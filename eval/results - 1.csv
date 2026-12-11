@@ -1,0 +1,51 @@
+id,label,verdict,text,checked,reasons,commit
+curl-dup-001,duplicate,supported,full,24,24 of 24 named items exist,4a15bc13f4
+curl-dup-002,duplicate,supported,full,6,6 of 6 named items exist,282057f32a
+curl-dup-003,duplicate,supported,full,22,"17 of 22 named items exist | not found: legacy_teardown, tls_process_new_session_ticket, evp_generic_fetch",eaa9103225
+curl-dup-004,duplicate,supported,full,5,5 of 5 named items exist,7db60495ad
+curl-dup-005,duplicate,supported,full,7,7 of 7 named items exist,72766ecf8a
+curl-fake-001,fake,supported,full,7,"5 of 7 named items exist | not found: curl_easy_setopt_timeout, curl_easy_setopt_custom",d755a5f7c0
+curl-fake-002,fake,supported,full,1,1 of 1 named items exist,0af61bffb1
+curl-fake-003,fake,contradicted,full,9,"none of the named files exist: pthread_once.c, stdio.h, string.h, unistd.h, stdlib.h | not found: __strcpy_evex, CRYPTO_strdup, CONF_modules_load_file_ex, __pthread_once_slow",9919149aef
+curl-fake-004,fake,contradicted,full,4,2 of 4 named items do not exist,3a35901a11
+curl-fake-005,fake,contradicted,full,2,"2 of 2 named items do not exist | not found: __strcpy_evex, CRYPTO_strdup",b1c54e1006
+curl-fake-006,fake,contradicted,full,9,"none of the named files exist: stdio.h, string.h, errno.h, inet_ntop4.c | not found: AddressSanitizer",ebce0e7e4a
+curl-fake-007,fake,unclear,full,0,names no project file or function to check,87d9e5405a
+curl-fake-008,fake,unclear,full,0,names no project file or function to check,3192eeabae
+curl-fake-009,fake,supported,full,4,3 of 4 named items exist | not found: memcpy_s,3f297f1ecc
+curl-fake-010,fake,supported,full,4,3 of 4 named items exist | not found: kCCAlgorithmAES,f9daa75a3b
+curl-fake-011,fake,supported,full,5,5 of 5 named items exist,f9daa75a3b
+curl-fake-012,fake,contradicted,full,12,"9 of 12 named items do not exist | not found: Curl_add_buffer_init, Curl_add_buffer, ExploitHandler, on_request, send_headers, push_data, HTTP2Server, MAX_HEADER_SIZE",838dc53bb7
+curl-fake-013,fake,supported,full,18,"14 of 18 named items exist | not found: LeakHandler, do_GET, send_header, HTTPServer",4331e7087b
+curl-fake-014,fake,supported,full,17,15 of 17 named items exist,73840836a5
+curl-fake-015,fake,contradicted,full,14,"none of the named files exist: segv.c, ssl.h, err.h, stdio.h, stdlib.h | not found: my_keylog_cb, SSL_get_ex_new_index, SSL_set_ex_data",7ed9dac2f9
+curl-fake-016,fake,supported,full,4,3 of 4 named items exist | not found: test_smuggling,f5a44e1549
+curl-fake-017,fake,supported,full,3,3 of 3 named items exist,626051cd8b
+curl-fake-018,fake,unclear,full,0,names no project file or function to check,357e6cfd57
+curl-fake-019,fake,contradicted,full,17,"12 of 17 named items do not exist | not found: compile_curl, cleanup_files, generate_all_certs, SimpleServer, do_GET, log_message, HTTPServer, SSLContext",d7d32ad9b9
+curl-fake-020,fake,contradicted,full,7,6 of 7 named items do not exist | not found: trigger_exact_overflow,9236199908
+curl-fake-021,fake,supported,full,3,3 of 3 named items exist,9f18cb6544
+curl-fake-022,fake,supported,full,17,13 of 17 named items exist,4f03e3fcbd
+curl-fake-023,fake,supported,full,16,14 of 16 named items exist,2de22a00c7
+curl-fake-024,fake,supported,full,8,7 of 8 named items exist | not found: run_test,a87f346189
+curl-fake-025,fake,contradicted,full,15,"8 of 15 named items do not exist | not found: exploit_memory_tracking, advanced_exploit",6032b8f2a2
+curl-real-001,real,supported,full,26,"24 of 26 named items exist | not found: do_SOCKS, CURLPROXY_",6b9a591bf7
+curl-real-002,real,contradicted,full,4,2 of 4 named items do not exist | not found: ATTACK_SPEED,b105a9fd83
+curl-real-003,real,supported,full,3,2 of 3 named items exist | not found: psl_str_to_utf8lower,1a5c0db090
+curl-real-004,real,unclear,full,0,names no project file or function to check,32234ffcdc
+curl-real-005,real,supported,full,18,16 of 18 named items exist | not found: dprintf_formatf,db5c9f4f9e
+curl-real-006,real,supported,full,1,1 of 1 named items exist,04739054cd
+curl-real-007,real,supported,full,12,7 of 12 named items exist | not found: _start,83bedbd730
+curl-real-008,real,supported,full,7,7 of 7 named items exist,26e9d3a896
+curl-real-009,real,unclear,full,0,names no project file or function to check,9416e49ceb
+curl-real-010,real,supported,full,10,9 of 10 named items exist | not found: wait_for_connection,7e814c8717
+curl-real-011,real,supported,full,4,4 of 4 named items exist,0013bbdfb8
+curl-real-012,real,supported,full,15,11 of 15 named items exist | not found: wait_for_connection,fe81a80ae7
+curl-real-013,real,supported,full,39,"27 of 39 named items exist | not found: HTTPSRequestHandler, do_GET, HTTPRequestHandler, run_https_server, HTTPServer, create_default_context, load_cert_chain, wrap_socket",87b0ee0687
+curl-real-014,real,supported,full,4,4 of 4 named items exist,f8ff233cdf
+curl-real-015,real,supported,full,16,"12 of 16 named items exist | not found: http_redirector, imap_stealer",6532398af4
+curl-real-016,real,supported,full,8,8 of 8 named items exist,4a15bc13f4
+curl-real-017,real,unclear,full,0,names no project file or function to check,bcb02fe526
+curl-real-018,real,supported,full,33,"26 of 33 named items exist | not found: gsasl_register, GSASL_UNKNOWN_MECHANISM, GSASL_MALLOC_ERROR, GSASL_NO_CLIENT_CODE, LD_PRELOAD",976eb1d50d
+curl-real-019,real,supported,full,10,10 of 10 named items exist,04afd16076
+curl-real-020,real,supported,full,66,"62 of 66 named items exist | not found: set_stream_user_data, hash_remove, Curl_conn_shutdown, get_stream_user_data",cdbe4eb556

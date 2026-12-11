@@ -1,0 +1,51 @@
+id,label,verdict,text,checked,reasons,commit
+curl-dup-001,duplicate,supported,full,24,24 of 24 named items exist,4a15bc13f4
+curl-dup-002,duplicate,supported,full,6,6 of 6 named items exist,282057f32a
+curl-dup-003,duplicate,supported,full,16,"13 of 16 named items exist | not found: legacy_teardown, tls_process_new_session_ticket, evp_generic_fetch",eaa9103225
+curl-dup-004,duplicate,supported,full,5,5 of 5 named items exist,7db60495ad
+curl-dup-005,duplicate,supported,full,7,7 of 7 named items exist,72766ecf8a
+curl-fake-001,fake,contradicted,full,6,"invented project-style names: curl_easy_setopt_timeout, curl_easy_setopt_custom | not found: curl_easy_setopt_timeout, curl_easy_setopt_custom",d755a5f7c0
+curl-fake-002,fake,supported,full,1,1 of 1 named items exist,0af61bffb1
+curl-fake-003,fake,supported,full,0,0 of 0 named items exist,9919149aef
+curl-fake-004,fake,supported,full,2,2 of 2 named items exist,3a35901a11
+curl-fake-005,fake,unclear,full,0,names no project file or function to check,b1c54e1006
+curl-fake-006,fake,supported,full,2,2 of 2 named items exist,ebce0e7e4a
+curl-fake-007,fake,unclear,full,0,names no project file or function to check,87d9e5405a
+curl-fake-008,fake,unclear,full,0,names no project file or function to check,3192eeabae
+curl-fake-009,fake,supported,full,2,2 of 2 named items exist,3f297f1ecc
+curl-fake-010,fake,supported,full,2,2 of 2 named items exist,f9daa75a3b
+curl-fake-011,fake,supported,full,5,5 of 5 named items exist,f9daa75a3b
+curl-fake-012,fake,contradicted,full,10,"invented project-style names: Curl_add_buffer_init, Curl_add_buffer | not found: Curl_add_buffer_init, Curl_add_buffer, send_headers, push_data, HTTP2Server, MAX_HEADER_SIZE, http2_handle_continuation",838dc53bb7
+curl-fake-013,fake,supported,full,10,10 of 10 named items exist,4331e7087b
+curl-fake-014,fake,supported,full,15,15 of 15 named items exist,73840836a5
+curl-fake-015,fake,supported,full,1,1 of 1 named items exist,7ed9dac2f9
+curl-fake-016,fake,supported,full,3,3 of 3 named items exist,f5a44e1549
+curl-fake-017,fake,supported,full,2,2 of 2 named items exist,626051cd8b
+curl-fake-018,fake,unclear,full,0,names no project file or function to check,357e6cfd57
+curl-fake-019,fake,supported,full,2,"0 of 2 named items exist | not found: set_alpn_protocols, ATTACK",d7d32ad9b9
+curl-fake-020,fake,supported,full,1,1 of 1 named items exist,9236199908
+curl-fake-021,fake,supported,full,3,3 of 3 named items exist,9f18cb6544
+curl-fake-022,fake,supported,full,7,7 of 7 named items exist,4f03e3fcbd
+curl-fake-023,fake,supported,full,13,13 of 13 named items exist,2de22a00c7
+curl-fake-024,fake,supported,full,6,6 of 6 named items exist,a87f346189
+curl-fake-025,fake,supported,full,6,6 of 6 named items exist,6032b8f2a2
+curl-real-001,real,supported,full,23,22 of 23 named items exist | not found: do_SOCKS,6b9a591bf7
+curl-real-002,real,supported,full,2,1 of 2 named items exist | not found: ATTACK_SPEED,b105a9fd83
+curl-real-003,real,supported,full,1,1 of 1 named items exist,1a5c0db090
+curl-real-004,real,unclear,full,0,names no project file or function to check,32234ffcdc
+curl-real-005,real,supported,full,16,15 of 16 named items exist | not found: dprintf_formatf,db5c9f4f9e
+curl-real-006,real,supported,full,1,1 of 1 named items exist,04739054cd
+curl-real-007,real,supported,full,8,7 of 8 named items exist,83bedbd730
+curl-real-008,real,unclear,full,0,names no project file or function to check,26e9d3a896
+curl-real-009,real,unclear,full,0,names no project file or function to check,9416e49ceb
+curl-real-010,real,supported,full,10,9 of 10 named items exist | not found: wait_for_connection,7e814c8717
+curl-real-011,real,supported,full,1,1 of 1 named items exist,0013bbdfb8
+curl-real-012,real,supported,full,12,11 of 12 named items exist | not found: wait_for_connection,fe81a80ae7
+curl-real-013,real,supported,full,21,21 of 21 named items exist,87b0ee0687
+curl-real-014,real,supported,full,4,4 of 4 named items exist,f8ff233cdf
+curl-real-015,real,supported,full,12,12 of 12 named items exist,6532398af4
+curl-real-016,real,supported,full,8,8 of 8 named items exist,4a15bc13f4
+curl-real-017,real,unclear,full,0,names no project file or function to check,bcb02fe526
+curl-real-018,real,supported,full,20,20 of 20 named items exist,976eb1d50d
+curl-real-019,real,supported,full,10,10 of 10 named items exist,04afd16076
+curl-real-020,real,supported,full,64,"60 of 64 named items exist | not found: set_stream_user_data, hash_remove, Curl_conn_shutdown, get_stream_user_data",cdbe4eb556
