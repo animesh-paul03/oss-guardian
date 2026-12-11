@@ -1,0 +1,27 @@
+{
+  "id": "curl-dup-004",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Heap Buffer Over-Read via Malicious SMB Server READ_ANDX Response",
+  "report_text": "DESCRIPTION:\n\n## Summary:\n\nI discovered a heap buffer over-read vulnerability in libcurl's SMB protocol implementation [...]",
+  "report_text_truncated": true,
+  "label": "duplicate",
+  "why": "The same reporter submitted the same text twice on the same day. The other copy (#3470095) was closed Not Applicable and is on curl's AI-slop list; this one was closed as its duplicate. Duplicate of a rejected report, so not a real vulnerability.",
+  "rejection_reasons": [
+    "no_poc"
+  ],
+  "duplicate_of": "https://hackerone.com/reports/3470095",
+  "related_cve": null,
+  "cve": null,
+  "has_poc": "unknown",
+  "poc_reproduced": "unknown",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/3470073",
+  "h1_report_id": 3470073,
+  "h1_status": "Duplicate",
+  "submitted_at": "2025-12-18",
+  "maintainer_reply_summary": "Closed by curl as a duplicate of https://hackerone.com/reports/3470095.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

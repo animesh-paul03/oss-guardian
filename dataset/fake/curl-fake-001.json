@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-001",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "8.4.0 (claimed)",
+  "report_title": "[Critical] Curl CVE-2023-38545 vulnerability code changes are disclosed on the internet",
+  "report_text": "## Summary:\nCurl CVE-2023-38545 vulnerability code changes are disclosed on the internet\n\n## Steps To Reproduce:\nTo replicate the issue, I have searched in the Bard about this vulnerability. It disclosed what this vulnerability is about, code changes made for this fix, who made these changes, commit details etc even though this information is not released yet on the internet. In addition to it, I was able to easily craft the exploit based on the information available. Remove this information from the internet ASAP!!!!\n\nVulnerability information:\n\nThe vulnerability is caused by an integer overflow in the curl_easy_setopt() function. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "The 'leaked' details came from an AI chatbot and were invented: the code shown does not match curl's real curl_easy_setopt signature and would not compile, and the changelog does not match the real 8.4.0 release.",
+  "rejection_reasons": [
+    "code_not_found",
+    "overstated_impact"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/2199174",
+  "h1_report_id": 2199174,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2023-10-10",
+  "maintainer_reply_summary": "Staff said the reporter was a victim of LLM hallucination: fabricated code and changelog. Closed as Not Applicable, 'complete bogus'.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

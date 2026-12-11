@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-008",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "7.81.0+ (claimed)",
+  "report_title": "Path Traversal Vulnerability in curl via Unsanitized IPFS_PATH Environment Variable",
+  "report_text": "A path traversal vulnerability exists in curl versions with IPFS support (7.81.0+). The IPFS_PATH environment variable is not properly sanitized, allowing attackers to read arbitrary files by manipulating directory traversal sequences (e.g., ../../../../etc). [...]\n\n## Type of AI used:\n\nDeepseek R1 [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "IPFS_PATH is a trusted environment variable. Anyone who can set it can already point it anywhere, so '../' adds no capability; the attacker would already need local control of the user's environment.",
+  "rejection_reasons": [
+    "by_design",
+    "not_reachable"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "true",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3100073",
+  "h1_report_id": 3100073,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-04-18",
+  "maintainer_reply_summary": "Maintainers explained the variable is trusted and set by the user; setting it to a traversal path gives nothing beyond setting it directly. The behavior reproduces, but it is not a security issue.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

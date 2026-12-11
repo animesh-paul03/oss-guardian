@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-004",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Exploitable Format String Vulnerability in curl_mfprintf Function",
+  "report_text": "Summary:\n\nThe curl_mfprintf function in the curl_printf.h file contains a format string vulnerability that allows an attacker to inject arbitrary format specifiers. [...]\n\nSteps To Reproduce: test_printf.c\n    char* user_input = \"%x %x %x %x\";\n    curl_mfprintf(stdout, user_input); [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "The 'PoC' is the calling program misusing a printf-style function by passing a format string without matching arguments. That is a well-known caller error (CWE-134) in the test code, not a flaw in curl.",
+  "rejection_reasons": [
+    "by_design",
+    "not_reachable"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "false",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/2819666",
+  "h1_report_id": 2819666,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2024-11-04",
+  "maintainer_reply_summary": "Maintainers explained that passing a format string without matching arguments is invalid use of any printf-style function and a user error, not a curl security issue. Closed.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

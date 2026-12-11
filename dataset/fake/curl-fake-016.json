@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-016",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "HTTP Request Smuggling Vulnerability Analysis - cURL Security Report",
+  "report_text": "## Summary:\ncURL does not explicitly reject HTTP requests that contain both Transfer-Encoding and Content-Length headers, which can lead to HTTP request smuggling vulnerabilities (CWE-444) when the request passes through intermediary systems [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "curl sends exactly the headers the user asks it to send; that is documented behavior. Any smuggling risk would be a flaw in the servers or proxies receiving it, not in curl.",
+  "rejection_reasons": [
+    "by_design",
+    "out_of_scope"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "true",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3249936",
+  "h1_report_id": 3249936,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-07-13",
+  "maintainer_reply_summary": "Lead maintainer said this is a user telling curl to send those headers, which is documented; any exploit would be a server problem. Criticized the AI-formatted, wordy report. Closed.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

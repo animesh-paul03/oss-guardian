@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-011",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Double Free Vulnerability in libcurl Cookie Management (cookie.c)",
+  "report_text": "## Description:\nTwo **Double Free** vulnerabilities have been identified in the `cookie.c` file of the `libcurl` library. These issues occur due to improper memory management, where the same memory area is freed multiple times under certain conditions. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "No input that triggers the claimed double free. Maintainers could not reproduce it, existing cookie tests do not hit it, and the reporter admitted AddressSanitizer shows no error, which it would for a real double free.",
+  "rejection_reasons": [
+    "no_poc",
+    "code_not_found"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3117697",
+  "h1_report_id": 3117697,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-04-29",
+  "maintainer_reply_summary": "Several maintainers asked for a reproducer and could not trigger it; one said it reeked of AI. Since AddressSanitizer showed nothing, they did not believe a double free existed. Closed.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

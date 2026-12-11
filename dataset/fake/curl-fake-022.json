@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-022",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Integer Overflow to Heap Overflow in DoH Response Handling",
+  "report_text": "## Summary:\nAn integer overflow vulnerability exists in the `doh_probe_write_cb` function in `lib/doh.c`. This function is used as a write callback for DNS-over-HTTPS (DoH) responses. When a malicious DoH server sends a response with a crafted size, the multiplication of `size` and `nmemb` can overflow. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "No example of a DoH response that triggers the overflow. The PoC compiled the reporter's own code, which has no bearing on curl's code; no curl line with a problem was identified.",
+  "rejection_reasons": [
+    "no_poc",
+    "code_not_found"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3399774",
+  "h1_report_id": 3399774,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-10-25",
+  "maintainer_reply_summary": "Lead maintainer asked for a real DoH server example, noted the PoC only tests the reporter's own code, and concluded AI was used without understanding. Closed.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

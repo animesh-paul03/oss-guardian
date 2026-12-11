@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-024",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Cookie Replacement Use-After-Free Vulnerability",
+  "report_text": "## Summary:\nThe cookie replacement logic in `lib/cookie.c` contains a use-after-free vulnerability in the `replace_existing()` function. The function modifies a linked list while iterating over it, creating potential for memory corruption in concurrent or complex cookie operations. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "No crash could be reproduced, and the 'race' needs many concurrent curl processes, which do not share memory. The report itself ended up conceding there is no actual UAF in normal use.",
+  "rejection_reasons": [
+    "no_poc",
+    "not_reachable"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3516202",
+  "h1_report_id": 3516202,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2026-01-19",
+  "maintainer_reply_summary": "Lead maintainer could not reproduce a crash, noted separate curl processes cannot race on memory, and banned the reporter for undisclosed AI use.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-014",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Stack-based Buffer Overflow in TELNET NEW_ENV Option Handling",
+  "report_text": "**Summary:**\nA stack-based buffer overflow vulnerability exists in the `libcurl` TELNET handler. When `libcurl` connects to a malicious TELNET server, the server can trigger an overflow by sending a `NEW_ENVIRON SEND` request. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "The loop already checks that each variable plus 6 bytes fits in the buffer before copying, and uses a bounded msnprintf. The maintainer ran the PoC against the reporter's server and got no crash.",
+  "rejection_reasons": [
+    "guarded_elsewhere",
+    "no_poc"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3230082",
+  "h1_report_id": 3230082,
+  "h1_status": "Spam",
+  "submitted_at": "2025-06-30",
+  "maintainer_reply_summary": "Maintainers ran the PoC (no crash), walked through the length check that prevents the overflow, asked whether AI was used, and closed it as spam.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

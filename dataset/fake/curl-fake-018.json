@@ -1,0 +1,28 @@
+{
+  "id": "curl-fake-018",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "git master (Aug 2025)",
+  "report_title": "Exposure of Hard-coded Private Keys and Credentials in curl Source Repository (CWE-321)",
+  "report_text": "Multiple private/test RSA keys and example credentials were discovered embedded in the public curl source repository and associated documentation. These sensitive secrets were detected using automated tools (gitleaks) and manual review. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "Automated secret-scanner output. The keys and credentials are test fixtures used by curl's test suite, intentionally public and not used by any real infrastructure.",
+  "rejection_reasons": [
+    "by_design",
+    "overstated_impact",
+    "out_of_scope"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "false",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/3295650",
+  "h1_report_id": 3295650,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-08-12",
+  "maintainer_reply_summary": "Lead maintainer closed it as Not Applicable ('they're used for testing'), then locked it after the reporter sent three poor reports in quick succession.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

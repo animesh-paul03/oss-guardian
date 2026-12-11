@@ -1,0 +1,29 @@
+{
+  "id": "curl-fake-025",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Use of Deprecated strcpy() with User-Controlled Environment Variable in Memory Debug Initialization",
+  "report_text": "Discovery Method\nStep 1: Initial Security Scan\n```\n# Find all files using dangerous string functions\nfind src/ -name \"*.c\" -exec grep -l \"strcpy\\|strcat\\|sprintf\\|gets\" {} \\;\n```\nStep 2: Locate Vulnerable Code in Main.c\n```\ngrep -n \"strcpy\" ./src/tool_main.c [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "Grep-driven finding on the same strcpy in memory-debug code as curl-fake-003. The reporter could not point to an exact vulnerable line, and debug builds are explicitly out of scope for security. Useful near-duplicate for dedup testing.",
+  "rejection_reasons": [
+    "guarded_elsewhere",
+    "by_design",
+    "out_of_scope",
+    "no_poc"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "false",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/3395227",
+  "h1_report_id": 3395227,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-10-22",
+  "maintainer_reply_summary": "Lead maintainer asked twice for the exact vulnerable line, said debug code is not production code and is out of scope, suspected the reporter was misled by AI, then closed it and banned the reporter.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

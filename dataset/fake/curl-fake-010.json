@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-010",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Use of a Broken or Risky Cryptographic Algorithm (CWE-327) in libcurl",
+  "report_text": "## Summary:\nThe DES cipher (Data Encryption Standard) is used in the `curl_ntlm_core.c` file of libcurl. DES is considered insecure due to its short key length (56 bits) and its susceptibility to brute-force attacks. Modern cryptographic standards recommend replacing DES with AES [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "DES is used because the NTLM (v1) authentication protocol requires it; a user who wants NTLM needs DES, and a user who doesn't want NTLM won't use DES either. Scanner-style finding with no attack scenario.",
+  "rejection_reasons": [
+    "by_design",
+    "no_poc"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "false",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/3116935",
+  "h1_report_id": 3116935,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-04-29",
+  "maintainer_reply_summary": "Lead maintainer closed it as Not Applicable: not a security problem, since NTLM requires DES and you cannot use NTLM without it, in curl or elsewhere.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

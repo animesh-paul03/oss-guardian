@@ -1,0 +1,28 @@
+{
+  "id": "curl-fake-002",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "git master (Dec 2023)",
+  "report_title": "Buffer Overflow Vulnerability in WebSocket Handling",
+  "report_text": "## Summary:\nI would like to report a potential security vulnerability in the WebSocket handling code of the curl library. The issue is related to the usage of the `strcpy` function, which can lead to a buffer overflow if the length of the input is not properly checked. The vulnerable code snippet is located at lib/ws.c#L581.\n\n## Steps To Reproduce:\n1. Trigger the WebSocket functionality with a crafted request.\n2. Provide a base64-encoded nonce value that exceeds the buffer size.\n3. Observe that the `strcpy` function is used without proper bounds checking. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "A length check right before the strcpy already prevents any overflow. The reporter could not show how the length could exceed the buffer, and the code he later quoted was not in curl's actual source.",
+  "rejection_reasons": [
+    "guarded_elsewhere",
+    "no_poc",
+    "code_not_found"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "false",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/2298307",
+  "h1_report_id": 2298307,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2023-12-28",
+  "maintainer_reply_summary": "Maintainer pointed to the existing boundary check before strcpy, noted the quoted code was not in git master, asked for an actual overflow, then closed it as a waste of time.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

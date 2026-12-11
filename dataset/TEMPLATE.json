@@ -1,0 +1,20 @@
+{
+  "id": "project-label-001",
+  "project": "",
+  "repo_url": "",
+  "version": "unknown",
+  "report_title": "",
+  "report_text": "",
+  "label": "fake | real | duplicate",
+  "why": "",
+  "rejection_reasons": [],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "unknown",
+  "ai_suspected": "unknown",
+  "source_url": "",
+  "maintainer_reply_summary": "",
+  "labeled_by": "Animesh",
+  "labeled_on": "YYYY-MM-DD"
+}

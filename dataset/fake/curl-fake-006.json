@@ -1,0 +1,28 @@
+{
+  "id": "curl-fake-006",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Buffer Overflow Risk in Curl_inet_ntop and inet_ntop4",
+  "report_text": "The `Curl_inet_ntop` function is designed to convert IP addresses from binary format to human-readable string format [...] However, insufficient validation of buffer size (`buf`) in these functions exposes the implementation to **buffer overflow risks** [...] This report analyzes vulnerabilities in both `Curl_inet_ntop` and `inet_ntop4`, demonstrates proof-of-concept [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "A size check (strlen(tmp) >= size) in Curl_inet_ntop already prevents the overflow. Running the reporter's PoC under ASAN and valgrind showed no error. Long 'risk' text with no concrete flaw.",
+  "rejection_reasons": [
+    "guarded_elsewhere",
+    "no_poc",
+    "overstated_impact"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/2887487",
+  "h1_report_id": 2887487,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2024-12-08",
+  "maintainer_reply_summary": "Maintainer ran the PoC with ASAN and valgrind: no overflow, existing length check prevents it. Project lead called it AI slop and closed it.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

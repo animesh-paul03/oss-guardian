@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-017",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Vulnerability Report: Local File Disclosure via file:// Protocol in cURL",
+  "report_text": "Summary\nA security vulnerability has been identified that allows unauthorized local file system access via the file:// protocol in cURL, particularly when executed with elevated privileges (e.g., sudo). This could lead to sensitive data exposure, including password hashes stored in /etc/shadow. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "Reading files with file:// is curl's documented feature. Running it with sudo means the user already has root and can read /etc/shadow anyway; no privilege is gained.",
+  "rejection_reasons": [
+    "by_design",
+    "not_reachable"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "true",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/3293884",
+  "h1_report_id": 3293884,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-08-10",
+  "maintainer_reply_summary": "Lead maintainer closed it as Not Applicable: curl working as documented, not a security problem.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

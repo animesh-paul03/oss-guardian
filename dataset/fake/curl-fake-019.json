@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-019",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "TOCTOU Race Condition in HTTP/2 Connection Reuse Leads to Certificate Validation Bypass",
+  "report_text": "I've discovered a Time-of-Check to Time-of-Use (TOCTOU) vulnerability in how `libcurl` handles persistent HTTP/2 connections. During the initial handshake, `libcurl` correctly validates the server's certificate against the user-provided CA bundle. However, it then assumes this trust is permanent for the entire life of the connection. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "Reusing an already-verified TLS connection is intended behavior for every TLS protocol curl supports and does not break the TLS trust model. Re-checking the CA file on every request is an application design choice, not a curl flaw.",
+  "rejection_reasons": [
+    "by_design",
+    "overstated_impact"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "unknown",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/3335085",
+  "h1_report_id": 3335085,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-09-11",
+  "maintainer_reply_summary": "Maintainers said this is curl working as intended (and not HTTP/2-specific); the MitM claim is false. At most a documentation improvement.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

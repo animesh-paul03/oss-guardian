@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-013",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Memory Leak in libcurl via Location Header Handling (CWE-770)",
+  "report_text": "## Summary:\nThis report details a memory leak vulnerability in libcurl that occurs when processing HTTP 3xx redirect responses containing a `Location:` header. Specifically, the memory allocated for the `Location:` header's value is not properly deallocated when the `Curl_easy` handle is reused [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "The claimed leak did not reproduce with the reporter's own command and server. Valgrind and curl's memory tracer showed no leak; the attached valgrind output only listed about 1.5 KB 'still reachable', which is not a leak.",
+  "rejection_reasons": [
+    "no_poc",
+    "overstated_impact"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": true,
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3158093",
+  "h1_report_id": 3158093,
+  "h1_status": "Spam",
+  "submitted_at": "2025-05-22",
+  "maintainer_reply_summary": "Maintainers tested the given command with valgrind and curl's internal tracer: no leak. The lead called it 100% AI slop submitted against project policy and closed it as spam.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}

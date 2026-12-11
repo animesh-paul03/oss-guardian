@@ -1,0 +1,27 @@
+{
+  "id": "curl-fake-005",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Buffer Overflow Vulnerability in strcpy() Leading to Remote Code Execution",
+  "report_text": "## Summary:\nThe vulnerability in the program arises from a classic buffer overflow, triggered by the unsafe use of the strcpy() function without bounds checking. [...] enabling arbitrary code execution and control over the system. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "Entirely generic text with no file, line, function or reproduction steps that point to curl. Repeated requests for a location or PoC went unanswered.",
+  "rejection_reasons": [
+    "code_not_found",
+    "no_poc"
+  ],
+  "duplicate_of": null,
+  "cve": null,
+  "has_poc": false,
+  "poc_reproduced": "false",
+  "ai_suspected": "unknown",
+  "source_url": "https://hackerone.com/reports/2871792",
+  "h1_report_id": 2871792,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2024-11-30",
+  "maintainer_reply_summary": "Three maintainers asked for the exact source location or step-by-step reproduction; none was given. They concluded the reporter had only found a strcpy call. Closed.",
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-10"
+}
