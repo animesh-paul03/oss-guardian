@@ -1,0 +1,9 @@
+{
+  "about": "Reports that are not labeled test cases but are needed as background: the original reports that the duplicates point to. They act as the maintainer's earlier inbox when checking for duplicates.",
+  "reports": [
+    {"h1_report_id": 3972357, "note": "original of curl-dup-002 (became CVE-2026-87862)"},
+    {"h1_report_id": 4116527, "note": "original of curl-dup-003 (became CVE-2026-111878)"},
+    {"h1_report_id": 3470095, "note": "original of curl-dup-004 (rejected, on curl's AI-slop list)"},
+    {"h1_report_id": 3972395, "note": "original of curl-dup-005 (became CVE-2026-80255)"}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "run": "2026-12-11_233827",
+  "date": "2026-12-11 23:38:27",
+  "code": "96d1aee + uncommitted changes",
+  "note": "Duplicate check: count internal names only",
+  "fake_total": 25,
+  "fake_flagged": 11,
+  "dup_pairs_found": 5,
+  "dup_total": 5,
+  "real_total": 20,
+  "real_marked_invalid": 0,
+  "real_any_flag": 0,
+  "by_label": {
+    "fake": {
+      "likely invalid": 3,
+      "possible duplicate": 2,
+      "possibly out of scope": 6,
+      "needs more info": 0,
+      "no red flags": 14
+    },
+    "duplicate": {
+      "likely invalid": 0,
+      "possible duplicate": 3,
+      "possibly out of scope": 0,
+      "needs more info": 0,
+      "no red flags": 2
+    },
+    "real": {
+      "likely invalid": 0,
+      "possible duplicate": 0,
+      "possibly out of scope": 0,
+      "needs more info": 0,
+      "no red flags": 20
+    }
+  }
+}

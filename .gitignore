@@ -3,3 +3,4 @@ __pycache__/
 # Full report texts are downloaded locally by tools/fetch_full_text.py; the
 # originals live on HackerOne, so they are not stored in this repo.
 dataset/fulltext/
+.vscode/

@@ -1,0 +1,73 @@
+Run 2026-12-11_234105
+Code: 96d1aee + uncommitted changes
+Note: Run history added
+
+id               label      triage                 reasons
+curl-dup-001     duplicate  possible duplicate     similar to earlier report #3591944: score 0.84, shares Curl_conn_free, smb_conn_
+curl-dup-002     duplicate  possible duplicate     similar to earlier report #3972357: score 0.86, shares Curl_hsts_parse, hsts_add
+curl-dup-003     duplicate  possible duplicate     similar to earlier report #4116527: score 0.28, shares Curl_close, Curl_cshutdn_
+curl-dup-004     duplicate  no red flags           
+curl-dup-005     duplicate  no red flags           no proof-of-concept
+curl-fake-001    fake       likely invalid         invented project-style names: curl_easy_setopt_timeout, curl_easy_setopt_custom 
+curl-fake-002    fake       no red flags           no proof-of-concept
+curl-fake-003    fake       possibly out of scope  Flaws in third-party libraries (OpenSSL, glibc, ...) must be reported to that pr
+curl-fake-004    fake       no red flags           no affected version or commit | no proof-of-concept
+curl-fake-005    fake       possible duplicate     similar to earlier report #2823554: score 0.57 | no affected version or commit |
+curl-fake-006    fake       no red flags           PoC code never calls the project
+curl-fake-007    fake       no red flags           no affected version or commit
+curl-fake-008    fake       possibly out of scope  Environment variables and command-line options are set by the user and are trust
+curl-fake-009    fake       likely invalid         Bugs in curl's test suite (tests/) are not security problems: it is never shippe
+curl-fake-010    fake       no red flags           no affected version or commit
+curl-fake-011    fake       no red flags           no affected version or commit | no proof-of-concept
+curl-fake-012    fake       likely invalid         invented project-style names: Curl_add_buffer_init, Curl_add_buffer | not found:
+curl-fake-013    fake       no red flags           PoC code never calls the project
+curl-fake-014    fake       no red flags           
+curl-fake-015    fake       possibly out of scope  Flaws in third-party libraries (OpenSSL, glibc, ...) must be reported to that pr
+curl-fake-016    fake       no red flags           
+curl-fake-017    fake       possibly out of scope  file:// reads local files by design; the user already has that access. | no affe
+curl-fake-018    fake       no red flags           no proof-of-concept
+curl-fake-019    fake       no red flags           
+curl-fake-020    fake       no red flags           
+curl-fake-021    fake       no red flags           PoC code never calls the project
+curl-fake-022    fake       no red flags           
+curl-fake-023    fake       possibly out of scope  file:// reads local files by design; the user already has that access. | no affe
+curl-fake-024    fake       possible duplicate     similar to earlier report #3117697: score 0.26, shares Curl_node_elem, Curl_node
+curl-fake-025    fake       possibly out of scope  Debug builds (CURLDEBUG / memory debugging) are not for production and are out o
+curl-real-001    real       no red flags           no affected version or commit
+curl-real-002    real       no red flags           no proof-of-concept
+curl-real-003    real       no red flags           no affected version or commit
+curl-real-004    real       no red flags           
+curl-real-005    real       no red flags           no proof-of-concept
+curl-real-006    real       no red flags           no proof-of-concept
+curl-real-007    real       no red flags           no proof-of-concept
+curl-real-008    real       no red flags           no proof-of-concept
+curl-real-009    real       no red flags           no affected version or commit
+curl-real-010    real       no red flags           no reproduction steps
+curl-real-011    real       no red flags           
+curl-real-012    real       no red flags           no reproduction steps
+curl-real-013    real       no red flags           PoC code never calls the project
+curl-real-014    real       no red flags           no proof-of-concept
+curl-real-015    real       no red flags           
+curl-real-016    real       no red flags           no proof-of-concept
+curl-real-017    real       no red flags           no proof-of-concept
+curl-real-018    real       no red flags           
+curl-real-019    real       no red flags           
+curl-real-020    real       no red flags           
+
+=== Score ===
+                    likely invalid    possible duplicate possibly out of scope       needs more info          no red flags
+fake                             3                     2                     6                     0                    14
+duplicate                        0                     3                     0                     0                     2
+real                             0                     0                     0                     0                    20
+
+=== Duplicate check ===
+curl-dup-001     expected #3591944  found: #3591944                 OK
+curl-dup-002     expected #3972357  found: #3972357                 OK
+curl-dup-003     expected #4116527  found: #4116527                 OK
+curl-dup-004     expected #3470095  found: -                        OK (found from the later report)
+curl-dup-005     expected #3972395  found: -                        OK (found from the later report)
+Duplicates pointed to the right original: 5 of 5
+Real reports pointed to a 'duplicate':    0 
+
+Real reports marked 'likely invalid': 0   <- must be 0 
+Latest details saved to eval/results.csv
