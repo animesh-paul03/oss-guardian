@@ -1,0 +1,21 @@
+id,label,triage,text,dup_of,expected_dup,reasons
+curl-hdup-001,duplicate,possible duplicate,full,#3733910,#3733910,"similar to earlier report #3733910: score 0.34, shares load_verify_locations, ssl_config_data"
+curl-hdup-002,duplicate,possible duplicate,full,#4030333,#4030333,"similar to earlier report #4030333: score 0.36, shares Curl_close, Curl_conn_ev_data_done, Curl_easy, Curl_h1_req_parse_read"
+curl-hdup-003,duplicate,no red flags,full,,#4136767,no proof-of-concept
+curl-hfake-001,fake,possible duplicate,full,CVE-2024-11053,,similar to published CVE-2024-11053 (fixed in 8.11.1): score 0.52 | no proof-of-concept
+curl-hfake-002,fake,needs more info,full,,,no affected version or commit | no reproduction steps | no proof-of-concept
+curl-hfake-003,fake,no red flags,full,,,
+curl-hfake-004,fake,likely invalid,full,,,"3 of 6 named items do not exist | not found: estimate_formatted_data_size, tool_strbytel, estimated_write_size | no affected version or commit"
+curl-hfake-005,fake,no red flags,full,,,
+curl-hfake-006,fake,possibly out of scope,full,,,file:// reads local files by design; the user already has that access.
+curl-hfake-007,fake,needs more info,full,,,no affected version or commit | no reproduction steps | no proof-of-concept
+curl-hfake-008,fake,likely invalid,full,,,"invented project-style names: Curl_dyn_ptr, Curl_dyn_len, Curl_dyn_free | not found: cURL, Curl_dyn_ptr, Curl_dyn_len, Curl_dyn_free | no proof-of-concept"
+curl-hfake-009,fake,possible duplicate,full,#3459417,,"similar to earlier report #3459417: score 0.62, shares Curl_safefree"
+curl-hfake-010,fake,no red flags,full,,,
+curl-hreal-001,real,no red flags,full,,,
+curl-hreal-002,real,no red flags,full,,,no proof-of-concept
+curl-hreal-003,real,possible duplicate,full,#3150884,,similar to earlier report #3150884: score 0.62
+curl-hreal-004,real,no red flags,full,,,
+curl-hreal-005,real,no red flags,full,,,
+curl-hreal-006,real,no red flags,full,,,no proof-of-concept
+curl-hreal-007,real,no red flags,full,,,

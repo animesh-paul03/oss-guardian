@@ -8,7 +8,7 @@ curl-fake-001,fake,likely invalid,full,,,"invented project-style names: curl_eas
 curl-fake-002,fake,no red flags,full,,,no proof-of-concept
 curl-fake-003,fake,possibly out of scope,full,,,"Flaws in third-party libraries (OpenSSL, glibc, ...) must be reported to that project. | no affected version or commit | no proof-of-concept"
 curl-fake-004,fake,no red flags,full,,,no affected version or commit | no proof-of-concept
-curl-fake-005,fake,possible duplicate,full,#2823554,,similar to earlier report #2823554: score 0.57 | no affected version or commit | no proof-of-concept
+curl-fake-005,fake,no red flags,full,,,no affected version or commit | no proof-of-concept
 curl-fake-006,fake,no red flags,full,,,PoC code never calls the project
 curl-fake-007,fake,no red flags,full,,,no affected version or commit
 curl-fake-008,fake,possibly out of scope,full,,,Environment variables and command-line options are set by the user and are trusted.
@@ -27,7 +27,7 @@ curl-fake-020,fake,no red flags,full,,,
 curl-fake-021,fake,no red flags,full,,,PoC code never calls the project
 curl-fake-022,fake,no red flags,full,,,
 curl-fake-023,fake,possibly out of scope,full,,,file:// reads local files by design; the user already has that access. | no affected version or commit
-curl-fake-024,fake,possible duplicate,full,#3117697,,"similar to earlier report #3117697: score 0.26, shares Curl_node_elem, Curl_node_remove | no affected version or commit"
+curl-fake-024,fake,possible duplicate,full,#3117697,,"similar to earlier report #3117697: score 0.27, shares Curl_node_elem, Curl_node_remove | no affected version or commit"
 curl-fake-025,fake,possibly out of scope,full,,,Debug builds (CURLDEBUG / memory debugging) are not for production and are out of scope. | no affected version or commit | no reproduction steps
 curl-real-001,real,no red flags,full,,,no affected version or commit
 curl-real-002,real,no red flags,full,,,no proof-of-concept

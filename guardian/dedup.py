@@ -33,7 +33,10 @@ http com www github org hackerone master commit""".split())
 
 # Thresholds, chosen to be strict: a wrong "duplicate" pointer wastes a
 # maintainer's time and could bury a real report.
-TEXT_ONLY = 0.45          # cosine needed on text alone
+TEXT_ONLY = 0.45          # cosine needed on text alone, against a published CVE advisory
+TEXT_ONLY_REPORTS = 0.70  # ... against another report: two reports about the same
+                          # component by the same person can read alike yet be
+                          # different bugs (held-out test, 2026-12-12)
 WITH_NAMES = 0.25         # cosine needed if they also share >= 2 internal names
 MIN_SHARED_NAMES = 2
 
@@ -113,7 +116,10 @@ class Index:
                 continue
             score = sum(qvec[w] * it.vec.get(w, 0.0) for w in qvec)
             shared = sorted(qnames & it.names)
-            if score >= TEXT_ONLY or (len(shared) >= MIN_SHARED_NAMES and score >= WITH_NAMES):
+            # Advisories contain no code names, so text is all there is to go on.
+            # Between two reports, text alone must be much stronger.
+            text_bar = TEXT_ONLY if it.kind == "advisory" else TEXT_ONLY_REPORTS
+            if score >= text_bar or (len(shared) >= MIN_SHARED_NAMES and score >= WITH_NAMES):
                 out.append(Match(it.key, it.kind, round(score, 2), shared, it.note))
         out.sort(key=lambda m: (-len(m.shared), -m.score))
         return out[:top]

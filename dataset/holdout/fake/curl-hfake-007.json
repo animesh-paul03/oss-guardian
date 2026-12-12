@@ -1,0 +1,32 @@
+{
+  "id": "curl-hfake-007",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Stack Buffer Overflow in cURL wolfSSL Backend (lib/vtls/wolfssl.c)",
+  "report_text": "**Summary:**\n\nA stack-based buffer overflow exists in the wssl_strerror function of cURL's wolfSSL TLS backend. The function uses an unsafe strcpy call, relying solely on a DEBUGASSERT macro for boundary checking. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "No source line that actually overflows was identified; the maintainer read the code and found it correct.",
+  "rejection_reasons": [
+    "guarded_elsewhere",
+    "no_poc"
+  ],
+  "duplicate_of": null,
+  "related_cve": null,
+  "cve": null,
+  "severity": null,
+  "cwe": null,
+  "has_poc": "unknown",
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3459636",
+  "advisory_url": null,
+  "h1_report_id": 3459636,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-12-09",
+  "maintainer_reply_summary": "Lead maintainer asked twice for the exact overflowing line, then closed it as not a security issue ('It's not a bug. It's not an overflow.') and banned the reporter.",
+  "holdout": true,
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-12"
+}

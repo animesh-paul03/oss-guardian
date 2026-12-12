@@ -3,6 +3,9 @@ r"""Run the claim check on every labeled report and score it.
 Usage (from the repo root, Windows):
     py eval\run_eval.py --curl-src ..\curl --note "what changed since last run"
 
+Add --holdout to score the held-out set (dataset/holdout/), which is never
+used for tuning rules: that is the honest score.
+
 Every run is kept: eval/runs/<date_time>/ holds that run's results, and
 eval/history.md gets one line per run, so progress can be shown step by step.
 
@@ -24,11 +27,12 @@ from guardian.triage import triage            # noqa: E402
 from guardian.dedup import Index, Item         # noqa: E402
 
 
-def load_reports(dataset_dir):
+def load_reports(dataset_dir, holdout=False):
     reports = []
     paths = []
+    base = os.path.join(dataset_dir, "holdout") if holdout else dataset_dir
     for label in ("fake", "real", "duplicate"):   # dataset/ also holds other JSON files
-        paths += glob.glob(os.path.join(dataset_dir, label, "*.json"))
+        paths += glob.glob(os.path.join(base, label, "*.json"))
     for path in sorted(paths):
         with open(path, encoding="utf-8") as f:
             reports.append(json.load(f))
@@ -64,10 +68,10 @@ def _git_state():
     return commit + (" + uncommitted changes" if dirty else "")
 
 
-def save_run(rows, metrics, printout, note):
+def save_run(rows, metrics, printout, note, holdout=False):
     """Keep this run forever: eval/runs/<date_time>/ and one line in eval/history.md."""
     now = datetime.datetime.now()
-    stamp = now.strftime("%Y-%m-%d_%H%M%S")
+    stamp = now.strftime("%Y-%m-%d_%H%M%S") + ("_holdout" if holdout else "")
     run_dir = os.path.join("eval", "runs", stamp)
     os.makedirs(run_dir, exist_ok=True)
     with open(os.path.join(run_dir, "results.csv"), "w", newline="", encoding="utf-8") as f:
@@ -142,12 +146,19 @@ def main():
     ap.add_argument("--dataset", default="dataset")
     ap.add_argument("--out", default="eval/results.csv", help="latest results (overwritten each run)")
     ap.add_argument("--note", default="", help="what changed since the last run, saved in the history")
+    ap.add_argument("--holdout", action="store_true", help="score the held-out set instead of the main set")
     a = ap.parse_args()
     fulltext_dir = os.path.join(a.dataset, "fulltext")
+    if a.holdout and a.out == "eval/results.csv":
+        a.out = "eval/results_holdout.csv"
 
-    reports = load_reports(a.dataset)
+    reports = load_reports(a.dataset, a.holdout)
+    # The maintainer's earlier inbox: all known reports (main + held-out set).
+    # Each report is only ever compared with items dated before it.
+    inbox = load_reports(a.dataset) + load_reports(a.dataset, True)
+    print("HELD-OUT SET (never used for tuning)" if a.holdout else "Main set", flush=True)
     print("Loading earlier reports and published CVEs...", flush=True)
-    index = build_index(reports, a.dataset, fulltext_dir)
+    index = build_index(inbox, a.dataset, fulltext_dir)
 
     rows, trees = [], {}
     for n, rep in enumerate(reports, 1):
@@ -221,7 +232,7 @@ def main():
         "by_label": {lab: {l: sum(1 for r in rows if r["label"] == lab and r["triage"] == l) for l in labels}
                      for lab in ["fake", "duplicate", "real"]},
     }
-    save_run(rows, metrics, "\n".join(_LOG), a.note)
+    save_run(rows, metrics, "\n".join(_LOG), ("[HOLDOUT] " if a.holdout else "") + a.note, a.holdout)
 
 
 if __name__ == "__main__":

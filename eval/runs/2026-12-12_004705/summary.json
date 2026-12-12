@@ -1,0 +1,36 @@
+{
+  "run": "2026-12-12_004705",
+  "date": "2026-12-12 00:47:05",
+  "code": "048c66b + uncommitted changes",
+  "note": "Dedup fix: report-vs-report text-only matches need score 0.70",
+  "fake_total": 25,
+  "fake_flagged": 10,
+  "dup_pairs_found": 5,
+  "dup_total": 5,
+  "real_total": 20,
+  "real_marked_invalid": 0,
+  "real_any_flag": 0,
+  "by_label": {
+    "fake": {
+      "likely invalid": 3,
+      "possible duplicate": 1,
+      "possibly out of scope": 6,
+      "needs more info": 0,
+      "no red flags": 15
+    },
+    "duplicate": {
+      "likely invalid": 0,
+      "possible duplicate": 3,
+      "possibly out of scope": 0,
+      "needs more info": 0,
+      "no red flags": 2
+    },
+    "real": {
+      "likely invalid": 0,
+      "possible duplicate": 0,
+      "possibly out of scope": 0,
+      "needs more info": 0,
+      "no red flags": 20
+    }
+  }
+}

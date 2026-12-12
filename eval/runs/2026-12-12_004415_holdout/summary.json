@@ -1,0 +1,36 @@
+{
+  "run": "2026-12-12_004415_holdout",
+  "date": "2026-12-12 00:44:15",
+  "code": "048c66b + uncommitted changes",
+  "note": "[HOLDOUT] First held-out test: no tuning",
+  "fake_total": 10,
+  "fake_flagged": 7,
+  "dup_pairs_found": 2,
+  "dup_total": 3,
+  "real_total": 7,
+  "real_marked_invalid": 0,
+  "real_any_flag": 1,
+  "by_label": {
+    "fake": {
+      "likely invalid": 2,
+      "possible duplicate": 2,
+      "possibly out of scope": 1,
+      "needs more info": 2,
+      "no red flags": 3
+    },
+    "duplicate": {
+      "likely invalid": 0,
+      "possible duplicate": 2,
+      "possibly out of scope": 0,
+      "needs more info": 0,
+      "no red flags": 1
+    },
+    "real": {
+      "likely invalid": 0,
+      "possible duplicate": 1,
+      "possibly out of scope": 0,
+      "needs more info": 0,
+      "no red flags": 6
+    }
+  }
+}

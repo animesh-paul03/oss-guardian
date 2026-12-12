@@ -1,0 +1,32 @@
+{
+  "id": "curl-hfake-004",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Disk Space Exhaustion leading to a Denial of Service (DoS)",
+  "report_text": "# Description\n\nThe tool_debug_cb function can write large amounts of debug data to a log file if the --trace or --trace-ascii options are used with a large volume of data. [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "Writing large trace logs when the user asks for tracing is expected behavior; debug logs are not meant for production. No security angle.",
+  "rejection_reasons": [
+    "by_design",
+    "out_of_scope"
+  ],
+  "duplicate_of": null,
+  "related_cve": null,
+  "cve": null,
+  "severity": null,
+  "cwe": null,
+  "has_poc": "unknown",
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3250490",
+  "advisory_url": null,
+  "h1_report_id": 3250490,
+  "h1_status": "Spam",
+  "submitted_at": "2025-07-14",
+  "maintainer_reply_summary": "Maintainers saw no security angle and asked how it was found; with no answer, the lead concluded it was AI-generated and closed it as spam.",
+  "holdout": true,
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-12"
+}

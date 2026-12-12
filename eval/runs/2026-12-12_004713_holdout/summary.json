@@ -1,0 +1,36 @@
+{
+  "run": "2026-12-12_004713_holdout",
+  "date": "2026-12-12 00:47:13",
+  "code": "048c66b + uncommitted changes",
+  "note": "[HOLDOUT] Re-run after dedup fix (set is now SEEN, not an honest test)",
+  "fake_total": 10,
+  "fake_flagged": 6,
+  "dup_pairs_found": 2,
+  "dup_total": 3,
+  "real_total": 7,
+  "real_marked_invalid": 0,
+  "real_any_flag": 0,
+  "by_label": {
+    "fake": {
+      "likely invalid": 2,
+      "possible duplicate": 1,
+      "possibly out of scope": 1,
+      "needs more info": 2,
+      "no red flags": 4
+    },
+    "duplicate": {
+      "likely invalid": 0,
+      "possible duplicate": 2,
+      "possibly out of scope": 0,
+      "needs more info": 0,
+      "no red flags": 1
+    },
+    "real": {
+      "likely invalid": 0,
+      "possible duplicate": 0,
+      "possibly out of scope": 0,
+      "needs more info": 0,
+      "no red flags": 7
+    }
+  }
+}

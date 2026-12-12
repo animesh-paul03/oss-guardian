@@ -1,0 +1,41 @@
+Run 2026-12-12_004713_holdout
+Code: 048c66b + uncommitted changes
+Note: [HOLDOUT] Re-run after dedup fix (set is now SEEN, not an honest test)
+
+id               label      triage                 reasons
+curl-hdup-001    duplicate  possible duplicate     similar to earlier report #3733910: score 0.34, shares load_verify_locations, ss
+curl-hdup-002    duplicate  possible duplicate     similar to earlier report #4030333: score 0.36, shares Curl_close, Curl_conn_ev_
+curl-hdup-003    duplicate  no red flags           no proof-of-concept
+curl-hfake-001   fake       possible duplicate     similar to published CVE-2024-11053 (fixed in 8.11.1): score 0.52 | no proof-of-
+curl-hfake-002   fake       needs more info        no affected version or commit | no reproduction steps | no proof-of-concept
+curl-hfake-003   fake       no red flags           
+curl-hfake-004   fake       likely invalid         3 of 6 named items do not exist | not found: estimate_formatted_data_size, tool_
+curl-hfake-005   fake       no red flags           
+curl-hfake-006   fake       possibly out of scope  file:// reads local files by design; the user already has that access.
+curl-hfake-007   fake       needs more info        no affected version or commit | no reproduction steps | no proof-of-concept
+curl-hfake-008   fake       likely invalid         invented project-style names: Curl_dyn_ptr, Curl_dyn_len, Curl_dyn_free | not fo
+curl-hfake-009   fake       no red flags           
+curl-hfake-010   fake       no red flags           
+curl-hreal-001   real       no red flags           
+curl-hreal-002   real       no red flags           no proof-of-concept
+curl-hreal-003   real       no red flags           
+curl-hreal-004   real       no red flags           
+curl-hreal-005   real       no red flags           
+curl-hreal-006   real       no red flags           no proof-of-concept
+curl-hreal-007   real       no red flags           
+
+=== Score ===
+                    likely invalid    possible duplicate possibly out of scope       needs more info          no red flags
+fake                             2                     1                     1                     2                     4
+duplicate                        0                     2                     0                     0                     1
+real                             0                     0                     0                     0                     7
+
+=== Duplicate check ===
+curl-hdup-001    expected #3733910  found: #3733910                 OK
+curl-hdup-002    expected #4030333  found: #4030333                 OK
+curl-hdup-003    expected #4136767  found: -                        MISSED
+Duplicates pointed to the right original: 2 of 3
+Real reports pointed to a 'duplicate':    0 
+
+Real reports marked 'likely invalid': 0   <- must be 0 
+Latest details saved to eval/results_holdout.csv

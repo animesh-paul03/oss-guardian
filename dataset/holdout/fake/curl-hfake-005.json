@@ -1,0 +1,31 @@
+{
+  "id": "curl-hfake-005",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Buffer Overflow in WebSocket Handshake (lib/ws.c:1287)",
+  "report_text": "## Summary:\nBuffer overflow vulnerability in curl's WebSocket implementation due to unsafe use of strcpy() in the handshake process. The vulnerability is located at lib/ws.c:1287 where strcpy(keyval, randstr) is called without proper bounds checking, despite having a bounds check earlier in the code [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "The strcpy is preceded by a length check that returns an error when the data is too long. Same claim as curl-fake-002 in the main set.",
+  "rejection_reasons": [
+    "guarded_elsewhere"
+  ],
+  "duplicate_of": null,
+  "related_cve": null,
+  "cve": null,
+  "severity": null,
+  "cwe": null,
+  "has_poc": "unknown",
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3392174",
+  "advisory_url": null,
+  "h1_report_id": 3392174,
+  "h1_status": "Not Applicable",
+  "submitted_at": "2025-10-21",
+  "maintainer_reply_summary": "Lead maintainer quoted the length check right before the strcpy, banned the reporter for AI slop and closed it ('AI slop deluxe').",
+  "holdout": true,
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-12"
+}

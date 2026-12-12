@@ -31,6 +31,7 @@ def main():
     paths = []
     for label in ("fake", "real", "duplicate"):
         paths += glob.glob(os.path.join(DATASET, label, "*.json"))
+        paths += glob.glob(os.path.join(DATASET, "holdout", label, "*.json"))
     for p in sorted(paths):
         with open(p, encoding="utf-8") as f:
             rid = json.load(f).get("h1_report_id")

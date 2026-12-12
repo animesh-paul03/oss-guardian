@@ -1,0 +1,32 @@
+{
+  "id": "curl-hfake-002",
+  "project": "curl",
+  "repo_url": "https://github.com/curl/curl",
+  "version": "unknown",
+  "report_title": "Memory Leak",
+  "report_text": "* in getparameter() via strdup() in tool_getparam.c > SIGSEGV [...] Detected By: AddressSanitizer [...] A memory leak vulnerability has been identified [...]",
+  "report_text_truncated": true,
+  "label": "fake",
+  "why": "A real but minor memory leak in the curl tool (fixed as a normal bug), not a security vulnerability. The AI-written explanation and patch were wrong, and AI use was not disclosed.",
+  "rejection_reasons": [
+    "regular_bug",
+    "overstated_impact"
+  ],
+  "duplicate_of": null,
+  "related_cve": null,
+  "cve": null,
+  "severity": null,
+  "cwe": null,
+  "has_poc": "unknown",
+  "poc_reproduced": "false",
+  "ai_suspected": "true",
+  "source_url": "https://hackerone.com/reports/3137657",
+  "advisory_url": null,
+  "h1_report_id": 3137657,
+  "h1_status": "Informative",
+  "submitted_at": "2025-05-09",
+  "maintainer_reply_summary": "Maintainers proposed their own fix, called the reporter's explanation and patch AI-hallucinated, and banned the reporter for undisclosed AI use. Closed Informative.",
+  "holdout": true,
+  "labeled_by": "Animesh",
+  "labeled_on": "2026-12-12"
+}

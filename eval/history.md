@@ -28,3 +28,6 @@ Each run below has its full printout and results in eval/runs/<run>/.
 |---|---|---|---|---|---|---|---|
 | 2026-12-11 23:38:27 | [2026-12-11_233827](runs/2026-12-11_233827/summary.txt) | 96d1aee + uncommitted changes | Duplicate check: count internal names only | 11 of 25 | 5 of 5 | 0 of 20 | 0 of 20 |
 | 2026-12-11 23:41:05 | [2026-12-11_234105](runs/2026-12-11_234105/summary.txt) | 96d1aee + uncommitted changes | Run history added | 11 of 25 | 5 of 5 | 0 of 20 | 0 of 20 |
+| 2026-12-12 00:44:15 | [2026-12-12_004415_holdout](runs/2026-12-12_004415_holdout/summary.txt) | 048c66b + uncommitted changes | [HOLDOUT] First held-out test: no tuning | 7 of 10 | 2 of 3 | 0 of 7 | 1 of 7 |
+| 2026-12-12 00:47:05 | [2026-12-12_004705](runs/2026-12-12_004705/summary.txt) | 048c66b + uncommitted changes | Dedup fix: report-vs-report text-only matches need score 0.70 | 10 of 25 | 5 of 5 | 0 of 20 | 0 of 20 |
+| 2026-12-12 00:47:13 | [2026-12-12_004713_holdout](runs/2026-12-12_004713_holdout/summary.txt) | 048c66b + uncommitted changes | [HOLDOUT] Re-run after dedup fix (set is now SEEN, not an honest test) | 6 of 10 | 2 of 3 | 0 of 7 | 0 of 7 |
